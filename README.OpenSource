@@ -1,8 +1,8 @@
 [
     {
         "Name": "cchromium_third_party_libjxl",                   # 上游开源软件名全称
-        "License": "Willem van Schaik","creativecommons",         # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE.TXT", "Zlib",     # 许可证所在文件路径
+        "License": "Willem van Schaik","creativecommons","Zlib", "zlib-acknowledgement"        # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE.md",     # 许可证所在文件路径
         "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
         "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
         "Description": "第三方软件libjxl"           # 开源软件功能描述

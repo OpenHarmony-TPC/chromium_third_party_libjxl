@@ -1,58 +1,11 @@
 [
     {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License": "Willem van Schaik"     # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
+        "Name": "jpeg-xl",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
         "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License": "creativecommons"    # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License":"Zlib"     # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License":  "zlib-acknowledgement"      # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License": "PngSuite License"     # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License": "Google Patent License for Fuchsia"     # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
-    },
-    {
-        "Name": "jpeg-xl",                   # 上游开源软件名全称
-        "License": "CC0-1.0"     # 上游开源软件中包含的许可证信息
-        "License File": "LICENSE",     # 许可证所在文件路径
-        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
-        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",   # 上游软件包发布地址
-        "Description": "第三方软件libjxl"           # 开源软件功能描述
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",
+        "Description": "第三方软件libjxl，处理 JPEG-XL 内容，并支持图像编码和解码"
     }
 ]

@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "jpeg-xl",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "a205468bc5d3a353fb15dae2398a101dff52f2d3",
+        "Owner": "huangjiewen2@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/gitlab.com/wg1/jpeg-xl.git@a205468bc5d3a353fb15dae2398a101dff52f2d3",
+        "Description": "第三方软件libjxl，处理 JPEG-XL 内容，并支持图像编码和解码"
+    }
+]
